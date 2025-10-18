@@ -18,7 +18,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // API routes
 app.use('/api/products', productsRouter);
-
+ 
 // create order
 app.post('/api/checkout', async (req, res) => {
   try {
